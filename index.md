@@ -33,7 +33,7 @@ My research uses machine learning to study narrative and culture. I work on ques
 
 ## Publications
 
-**Rohrbacher, K.**, Reincke, J., Mahlberg, M. (2027). Modeling Embodiment in Narrative Fiction. *Conference on Computational Humanities Research (CHR) 2027*. Long paper, accepted.
+**Rohrbacher, K.**, Reincke, J., Mahlberg, M. (2027). Modelling Embodiment in Narrative Fiction. In: E. Gius, G. Colavizza, K. Beelen (eds.), *Computational Humanities Research 2027*. Anthology of Computers and the Humanities, pp. 769–796. [https://doi.org/10.63744/XVJh2CiRs32v](https://doi.org/10.63744/XVJh2CiRs32v)
 
 **Rohrbacher, K.** (2027). Auf den Spuren des Chronotopos: Genre und räumlicher Ausdruck in Märchen-, Kriminal- und Abenteuerliteratur. *Annual Conference of the Association for Digital Humanities in the German-Speaking Areas (DHd) 2027*. Accepted.
 
