@@ -34,9 +34,9 @@ My research uses machine learning to study narrative and culture. I work on ques
 
 **Rohrbacher, K.**, Reincke, J., Mahlberg, M. (2027). Modelling Embodiment in Narrative Fiction. In: E. Gius, G. Colavizza, K. Beelen (eds.), *Computational Humanities Research 2027*. Anthology of Computers and the Humanities, pp. 769–796. [https://doi.org/10.63744/XVJh2CiRs32v](https://doi.org/10.63744/XVJh2CiRs32v)
 
-**Rohrbacher, K.** (2027). Auf den Spuren des Chronotopos: Genre und räumlicher Ausdruck in Märchen-, Kriminal- und Abenteuerliteratur. *Annual Conference of the Association for Digital Humanities in the German-Speaking Areas (DHd) 2027*. Accepted.
+**Rohrbacher, K.** (2027). Auf den Spuren des Chronotopos: Genre und räumlicher Ausdruck in Märchen-, Kriminal- und Abenteuerliteratur. *Annual Conference of the Association for Digital Humanities in the German-Speaking Areas (DHd) 2027*. Forthcoming.
 
-**Rohrbacher, K.** (2027). Opening Worlds: Narrative Beginnings and the Role of Setting. *Journal of Computational Literary Studies*. Preprint: *CCLS2025 Conference Preprints*, 4(1), 2025. [https://doi.org/10.26083/tuprints-00030149](https://doi.org/10.26083/tuprints-00030149)
+**Rohrbacher, K.** (2027). Opening Worlds: Narrative Beginnings and the Role of Setting. *Journal of Computational Literary Studies*. Forthcoming. Preprint: *CCLS2025 Conference Preprints*, 4(1), 2025. [https://doi.org/10.26083/tuprints-00030149](https://doi.org/10.26083/tuprints-00030149)
 
 **Rohrbacher, K.** (2027). "Lived Space": A Computational Study of Setting in Fiction. In: B. Herrmann, G. Grisot, R. Aust (eds.), *Comparing Landscapes. Approaches to Space and Affect in Literary Fiction*. Bielefeld University Press. Forthcoming. [[Preprint]](papers/rohrbacher_lived_space_preprint.pdf)
 
