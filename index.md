@@ -22,7 +22,7 @@ My research uses machine learning to study narrative and culture. I work on ques
 - 10/2026 <span class="news-tag talk">Talk</span><span class="news-tag paper">Paper</span> Long paper accepted at the Conference on Computational Humanities Research (CHR) 2027: "Modeling Embodiment in Narrative Fiction"
 - 10/2026 <span class="news-tag talk">Talk</span><span class="news-tag paper">Paper</span> Paper accepted at the Annual Conference of the Association for Digital Humanities in the German-Speaking Areas (DHd) 2027: "Auf den Spuren des Chronotopos: Genre und räumlicher Ausdruck in Märchen-, Kriminal- und Abenteuerliteratur"
 - 08/2026 <span class="news-tag talk">Talk</span><span class="news-tag paper">Paper</span> Long paper accepted at EMNLP 2026 (Main Conference): "How LLMs Build Fictional Worlds: Setting and Narrative Space in AI-Generated Creative Storytelling"
-- 08/2026 <span class="news-tag grant">Grant</span> Awarded the FAU Emergent Talents Initiative (ETI) Grant for the project "Nature in Motion: A Computational Study of Environmental Representation in Travel Writing"
+- 08/2026 <span class="news-tag grant">Grant</span> Awarded the FAU Emerging Talents Initiative (ETI) Grant for the project "Nature in Motion: A Computational Study of Environmental Representation in Travel Writing"
 - 07/2026 <span class="news-tag talk">Talk</span><span class="news-tag paper">Paper</span> Long paper at DH 2026, South Korea: "Towards the Automatic Detection of Animal Metaphors in Literary Texts"
 - 04/2026 <span class="news-tag talk">Talk</span> COMPTEXT 2026, University of Birmingham: "Modeling Embodiment in Narratives"
 - 2026 <span class="news-tag paper">Paper</span> "Bridging the Gaps: Integrating Bibliographic Metadata Into Wikidata for Literary Corpora", *Journal of Open Humanities Data*
@@ -48,7 +48,7 @@ My research uses machine learning to study narrative and culture. I work on ques
 
 Mahlberg, M. & **Rohrbacher, K.** (2026). Corpora in Digital Humanities and Corpus Linguistics. In: H. Nesi & P. Milin (eds.), *International Encyclopedia of Language and Linguistics* (3rd ed.). Elsevier, pp. 62–68. [https://doi.org/10.1016/B978-0-323-95504-1.01548-9](https://doi.org/10.1016/B978-0-323-95504-1.01548-9)
 
-**Rohrbacher, K.** (2025). de-Corp: A Corpus of German Fiction and Non-Fiction (1780–1930). *Journal of Open Humanities Data*, 11(1), 51. [https://doi.org/10.5334/johd.350](https://doi.org/10.5334/johd.350)
+**Rohrbacher, K.** (2025). de-Corp: A Corpus of German-language Fiction and Non-Fiction (1780–1930). *Journal of Open Humanities Data*, 11(1), 51. [https://doi.org/10.5334/johd.350](https://doi.org/10.5334/johd.350)
 
 Luederitz, C., Animesh, A., **Rohrbacher, K.**, Li, T., Piper, A., Potvin, C., & Etzion, D. (2023). Non-monetary narratives motivate businesses to engage with climate change. *Sustainability Science*, 18(6), 2649–2660. [https://doi.org/10.1007/s11625-023-01386-1](https://doi.org/10.1007/s11625-023-01386-1)
 
