@@ -36,6 +36,8 @@ My research uses machine learning to study narrative and culture. I work on ques
 
 **Rohrbacher, K.** (2027). Auf den Spuren des Chronotopos: Genre und räumlicher Ausdruck in Märchen-, Kriminal- und Abenteuerliteratur. *Annual Conference of the Association for Digital Humanities in the German-Speaking Areas (DHd) 2027*. Accepted.
 
+**Rohrbacher, K.** (forthcoming 2027). Opening Worlds: Narrative Beginnings and the Role of Setting. *Journal of Computational Literary Studies*. Preprint: *CCLS2025 Conference Preprints*, 4(1), 2025. [https://doi.org/10.26083/tuprints-00030149](https://doi.org/10.26083/tuprints-00030149)
+
 **Rohrbacher, K.**, Nieth, B., Salin, E., Eskofier, B., Mahlberg, M. (2026). How LLMs Build Fictional Worlds: Setting and Narrative Space in AI-Generated Creative Storytelling. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)*, pp. 41362–41384. Budapest, Hungary: Association for Computational Linguistics. [https://aclanthology.org/2026.emnlp-main.1815/](https://aclanthology.org/2026.emnlp-main.1815/)
 
 **Rohrbacher, K.** & Schrittesser, D. (2026). Bridging the Gaps: Integrating Bibliographic Metadata Into Wikidata for Literary Corpora. *Journal of Open Humanities Data*, 12(1), 37. [https://doi.org/10.5334/johd.483](https://doi.org/10.5334/johd.483)
@@ -45,8 +47,6 @@ My research uses machine learning to study narrative and culture. I work on ques
 **Rohrbacher, K.** (2026). "Lived Space": A Computational Study of Setting in Fiction. In: B. Herrmann, G. Grisot, R. Aust (eds.), *Comparing Landscapes. Approaches to Space and Affect in Literary Fiction*. Bielefeld University Press. Forthcoming. [[Preprint]](papers/rohrbacher_lived_space_preprint.pdf)
 
 Mahlberg, M. & **Rohrbacher, K.** (2026). Corpora in Digital Humanities and Corpus Linguistics. In: H. Nesi & P. Milin (eds.), *International Encyclopedia of Language and Linguistics* (3rd ed.). Elsevier, pp. 62–68. [https://doi.org/10.1016/B978-0-323-95504-1.01548-9](https://doi.org/10.1016/B978-0-323-95504-1.01548-9)
-
-**Rohrbacher, K.** (2025). Opening Worlds: Narrative Beginnings and the Role of Setting. *CCLS2025 Conference Preprints*, 4(1). [https://doi.org/10.26083/tuprints-00030149](https://doi.org/10.26083/tuprints-00030149)
 
 **Rohrbacher, K.** (2025). de-Corp: A Corpus of German Fiction and Non-Fiction (1780–1930). *Journal of Open Humanities Data*, 11(1), 51. [https://doi.org/10.5334/johd.350](https://doi.org/10.5334/johd.350)
 
